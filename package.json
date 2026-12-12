@@ -1,0 +1,24 @@
+{
+  "name": "day2",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/MooRyongPark/hello#readme",
+  "bugs": {
+    "url": "https://github.com/MooRyongPark/hello/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MooRyongPark/hello.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "coffee.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "pokemon": "^3.3.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}
